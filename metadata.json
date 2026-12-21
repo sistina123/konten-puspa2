@@ -1,0 +1,6 @@
+{
+  "name": "Content Planner",
+  "description": "Aplikasi produktivitas untuk mengelola ide konten, menghasilkan ide dan jadwal publikasi otomatis dengan AI, menyusun kalender editorial, dan memantau status pengerjaan konten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
